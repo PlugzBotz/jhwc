@@ -255,6 +255,24 @@ document.addEventListener("DOMContentLoaded", function () {
 
       products: [
           {
+          id: "Blueberry-Caviar 🫐🏆",
+          flag: "🇺🇸",
+          name: "Blueberry-Caviar 🫐🏆",
+          farm: "TOP SHLEF⚡️",
+          promoEligible: true,
+          type: "Cali Weed",
+          image: "ProductBC.png",
+          video: "VideoBC.mp4",
+          description: "Full Full Gaz⛽️ Full Full Terps👅 \n\n De la Cali TopTopShelf comme on en trouve plus sur le marché profitez en choisi par nos soins en Californie🫡",
+          tarifs: [
+            { weight: "5g", price: 60.0 },
+            { weight: "10g", price: 100.0 },
+            { weight: "25g", price: 200.0 },
+            { weight: "50g", price: 350.0 },
+            { weight: "100g", price: 600.0 },
+          ],
+        }, 
+          {
           id: "JellyLemon🍋‍🟩",
           flag: "🇺🇸",
           name: "JellyLemon🍋‍🟩",
@@ -285,6 +303,24 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategDry.png",
 
       products: [
+         {
+          id: "Humboldt-California ",
+          flag: "🇲🇦",
+          name: "Humboldt-California 🗽",
+          farm: "⛰️:GOLDEN-HILLS🔱🏝️",
+          promoEligible: true,
+          type: "Filtre/Dry",
+          image: "ProductHC.jpg",
+          video: "VideoHC.mp4",
+          description:` Premium HASH ⭐️⭐️⭐️⭐️⭐️
+Siason 2026/2027`,
+          tarifs: [
+            { weight: "10g", price: 80.0 },
+            { weight: "25g", price: 140.0 },
+            { weight: "50g", price: 250.0 },
+            { weight: "100g", price: 470.0 },
+          ],
+        },
          {
           id: "Kérosène Krash⛽️🍼✅ ",
           flag: "🇲🇦",
@@ -432,6 +468,36 @@ Profil aromatique :
       image: "CategFrozen.png",
 
       products: [
+         {
+          id: "FROZEN-SIFT USA 🥶🇺🇸‼️",
+          flag: "🇲🇦",
+          name: "FROZEN-SIFT USA 🥶🇺🇸‼️",
+          farm: "🏆CaliPlate x Lionboldt Farms 🏆",
+          promoEligible: true,
+          type: "Frozen",
+          image: "ProductFZU.jpg",
+          video: "VideoFZU.mp4",
+          description: `FROZEN-SIFT USA 🥶🇺🇸‼️
+Édition limité ⭐️⭐️⭐️⭐️⭐️
+Micron 🔬:   70-130u
+Saison 2027 🌎
+✅5 Strains🧬✅`,
+          variantTitle: 'Choisis ton goût 🥣 :',
+          jars: [
+            { name: 'North-Coast Og', emoji: '⛽️🇺🇸', colorClass: 'style-red' },
+            { name: 'Pi-Zew', emoji: '🧬🥧', colorClass: 'style-purple' },
+            { name: "Czar Face", emoji: "🍧🥶", colorClass: "style-brown" },
+            { name: "Super Kush Mint", emoji: "🌬️🍵", colorClass: "style-passion",},
+            { name: "Lemon Koi", emoji: "🍋🧃", colorClass: "style-yellow" },
+                ],
+          tarifs: [
+            { weight: "5g", price: 150.0 },
+            { weight: "10g", price: 260.0 },
+            { weight: "20g", price: 460.0 },
+            { weight: "50g", price: 950.0 },
+            { weight: "100g", price: 1850.0 },
+          ],
+        },
          {
           id: "FROZEN-SIFT🍫🥶",
           flag: "🇲🇦",
