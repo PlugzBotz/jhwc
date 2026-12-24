@@ -2,18 +2,10 @@
 // NOTIFICATION D'ACCUEIL : MODIFIE UNIQUEMENT CE BLOC
 // ============================================================
 const welcomeNoticeConfig = {
-  enabled: true, // false = désactiver la notification
-  image: "Flyer.jpg", // image à côté de index.html
+  enabled: false, // true pour afficher une nouvelle notification
+  image: "", // image à côté de index.html
   title: "📢 Information importante",
-  text: `⚠️ PROMO EXCEPTIONNELLE ⚠️
-
-🎁 5 GR DE FILTRE 🍫 OFFERTS 🎁
-
-🔥 À partir de 150 € de commande ! 🔥
-
-💎 Offre valable pendant quelques jours seulement cette semaine !
-
-⏳ Profitez-en avant qu’il ne soit trop tard ! ‼️`,
+  text: "",
   buttonText: "J'ai compris"
 };
 
